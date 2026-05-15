@@ -1,0 +1,83 @@
+<html>
+    <head>
+        <title>Color and Contrast</title>
+    </head>
+    <style>
+        .match-card {
+  background-color: #1a1d23; /* Dark background: 60% of the design */
+  border: 1px solid #30363d;
+  border-radius: 12px;
+  padding: 25px;
+  width: 350px;
+  text-align: center;
+}
+
+/* HIGH CONTRAST SIGNAL: Red against Dark */
+.status-bar {
+  color: #d90b0b; /* Electric Red */
+  font-weight: 900;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.live-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #ff4d4d;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #ff4d4d; /* Glow adds "visual weight" */
+}
+
+/* TYPOGRAPHY HIERARCHY */
+.team-name {
+  color: #ffffff; /* Pure white on dark = Maximum Contrast */
+  font-size: 1.5rem;
+  margin: 10px 0;
+}
+
+.vs {
+  color: #8b949e; /* Muted grey = Low Contrast (secondary info) */
+  font-style: italic;
+}
+
+/* THE CALL TO ACTION: Neon Contrast */
+.btn-watch {
+  margin-top: 20px;
+  background-color: #00f0ff; /* Neon Cyan */
+  color: #0d1117; /* Dark text on light button = very easy to read */
+  border: none;
+  padding: 10px 25px;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 0 0 20px rgba(0, 240, 255, 0.4);
+}
+
+    </style>
+    <body>
+        <div class="match-card">
+  <div class="status-bar">
+    <span class="live-dot"></span> LIVE
+  </div>
+
+  <div class="team-info">
+    <h3 class="team-name">TEAM BLUELOCK</h3>
+    <span class="vs">VS</span>
+    <h3 class="team-name">TEAM U-20</h3>
+  </div>
+
+  <button class="btn-watch">WATCH STREAM</button>
+</div>
+
+    </body>
+</html>
+
+
+
+
+
+
+
+
+
